@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Fate Machine | Magic Meatball</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-oracle="meatball">
+    <div class="background-effects"></div>
+
+    <header class="navbar">
+        <a class="brand" href="index.html">✦ THE FATE MACHINE</a>
+        <nav>
+            <a href="index.html">8 Ball</a>
+            <a class="active" href="meatball.html">Meatball</a>
+            <a href="conch.html">Conch</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="eyebrow">FRESH FROM THE FUTURE</div>
+        <h1>Ask the <span>Magic Meatball</span></h1>
+        <p class="subtitle">A little sauce. A little mystery. A whole lot of wisdom.</p>
+
+        <section class="oracle-area">
+            <div class="oracle meatball-oracle" id="oracle">
+                <div class="meatball-icon">🍝</div>
+                <div class="meatball-sauce">✦</div>
+            </div>
+        </section>
+
+        <section class="question-panel">
+            <label for="question">ASK YOUR QUESTION</label>
+            <div class="input-row">
+                <input id="question" type="text" placeholder="Will I become famous?">
+                <button class="ask-button" id="askButton">GET SAUCY</button>
+            </div>
+            <div class="quick-questions">
+                <span>Try asking:</span>
+                <button class="suggestion">Will I get rich?</button>
+                <button class="suggestion">Is pizza the answer?</button>
+            </div>
+            <p class="message" id="message">The meatball is thinking...</p>
+        </section>
+
+        <section class="result-panel">
+            <div>
+                <span class="panel-label">PREDICTIONS MADE</span>
+                <strong id="counter">0</strong>
+            </div>
+            <div class="history">
+                <div class="history-heading">
+                    <h2>Past Predictions</h2>
+                    <button id="clearHistory">CLEAR</button>
+                </div>
+                <ul id="historyList">
+                    <li class="empty-history">Your predictions will appear here.</li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="bottom-actions">
+            <button class="secondary-button" id="randomButton">✦ Surprise Me</button>
+            <button class="secondary-button" id="soundButton">♫ Sound: Off</button>
+        </div>
+    </main>
+
+    <footer>THE FATE MACHINE · SERVING FORTUNES DAILY</footer>
+</body>
+</html>
